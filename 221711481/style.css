@@ -1,0 +1,114 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;  /* light grey background */
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.15);
+    border-radius: 6px;
+}
+
+/* Hero heading (Welcome box) */
+h1 {
+    color: #222;
+    text-align: center;
+    border: 2px solid #444;    
+    padding: 15px;
+    background: linear-gradient(to right, #f9f9f9, #e6e6e6); 
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* Headings centered from here down */
+h2, h3 {
+    color: #333;
+    text-align: center;  /* center headings like "My Picture" and "My Favourite Sound" */
+}
+
+/* Center only the professional links */
+.links-box {
+    text-align: center;
+}
+
+.links-box a {
+    display: inline-block;
+    margin: 5px 10px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: 1px solid #444;
+    background-color: #eee;
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+.links-box a:hover {
+    background-color: #444;
+    color: white;
+}
+
+/* Keep project goals & features as proper lists */
+.project-section ul {
+    display: inline-block;   /* makes the whole list block centered */
+    text-align: left;        /* keeps bullets and text aligned properly */
+    margin: 10px auto;
+    padding-left: 20px;
+    list-style: disc;        /* show bullets */
+}
+
+
+
+/* Profile image */
+.profile-pic {
+    width: 200px;
+    height: 200px;
+    border-radius: 0;      /* square */
+    border: 2px solid #444;
+    display: block;
+    margin: 15px auto;     /* center horizontally */
+}
+
+/* Audio player */
+audio {
+    display: block;
+    margin: 15px auto;     /* center horizontally */
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10px;
+}
+th, td {
+    border: 1px solid #444;
+    padding: 8px;
+    text-align: center;
+}
+th {
+    background-color: #333;
+    color: white;
+}
+td {
+    background-color: #fafafa;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #333;
+    color: white;
+    border-radius: 4px;
+    text-align: center;
+}
+.btn:hover {
+    background: #555;
+}
